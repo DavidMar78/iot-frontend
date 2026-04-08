@@ -1,0 +1,20 @@
+.card {
+    margin: 20px;
+    background-color: #2ebcff;
+    color: white;
+    font-size: 30px;
+    width: 300px;
+    padding-bottom: 10px;
+}
+
+.title-container {
+    background-color: #1993c3;
+}
+
+h2 {
+    padding: 10px;
+}
+
+p {
+    padding: 10px;
+}
